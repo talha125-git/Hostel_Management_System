@@ -5,6 +5,6 @@
 
 🔹 2. Run the following commands in terminal:
 		git add .
-		git commit -m "Improve example section  "
+		git commit -m "Add Download PDF and html in view record   "
 		git push origin main
 	
