@@ -569,7 +569,10 @@ elif st.session_state.page == "View":
                     ('ALIGN', (0, 0), (-1, -1), 'CENTER'),
                     ('FONTNAME', (0, 0), (-1, 0), 'Helvetica-Bold'),
                     ('FONTSIZE', (0, 0), (-1, 0), 12),
-                    ('BOTTOMPADDING', (0, 0), (-1, 0), 12),
+                    ('TOPPADDING', (0, 0), (-1, -1), 15),  # Increased top padding
+                    ('BOTTOMPADDING', (0, 0), (-1, -1), 15),  # Increased bottom padding
+                    ('LEFTPADDING', (0, 0), (-1, -1), 10),  # Added left padding
+                    ('RIGHTPADDING', (0, 0), (-1, -1), 10),  # Added right padding
                     ('BACKGROUND', (0, 1), (-1, 1), colors.HexColor('#f8f9fa')),
                     ('FONTNAME', (0, 1), (-1, 1), 'Helvetica'),
                     ('FONTSIZE', (0, 1), (-1, 1), 14),

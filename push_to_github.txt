@@ -8,3 +8,6 @@
 		git commit -m "Add Download PDF and html in view record   "
 		git push origin main
 	
+
+run code 
+	streamlit run app.py
